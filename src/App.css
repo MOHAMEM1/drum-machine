@@ -1,0 +1,59 @@
+body {
+  background-color: #8d8d8d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Russo One', sans-serif;
+  user-select: none;
+}
+
+#drum-machine {
+  background-color: #b3b3b3;
+  border: 5px solid orange;
+  border-radius: 5px;
+  padding: 20px;
+  width: 400px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#display {
+  background-color: gray;
+  color: white;
+  padding: 15px;
+  font-size: 1.5rem;
+  width: 200px;
+  margin: 0 auto;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.drum-pad {
+  background-color: #808080;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  box-shadow: 3px 3px 5px black;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: all 0.1s;
+}
+
+.drum-pad:active, .drum-pad.active {
+  background-color: orange;
+  box-shadow: 0 0 0 black;
+  transform: translateY(3px);
+  color: white;
+}
